@@ -1,4 +1,4 @@
-# Advanced Networking & Security Case Study
+# Advanced Networking Case Study
 
 This repository contains a comprehensive enterprise networking case study completed as part of **Advanced Networking I** at Ontario Tech University.
 
